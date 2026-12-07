@@ -1,0 +1,6 @@
+method,ARI,cluster_ratio,debris_called_debris_pct
+DBSCAN alone,0.897,1.59,80.4
+HDBSCAN alone,0.912,0.98,38.4
+1. connectivity,0.906,11.64,0.0
+2. + density filter,0.906,1.02,79.8
+3. + grid refinement,0.995,1.0,79.8
